@@ -9,9 +9,6 @@ seed = input[0].split()[1]
 pass_start = int(input[1].split()[2]) + 100000000000000
 pass_length = int(input[2].split()[2])
 
-i = 0
-curr_phrase = seed
-
 def inv(x):
     x = x-len(seed)+1
     return ceil((-3 + sqrt(9 + 4*(2*x-2)))/2)
